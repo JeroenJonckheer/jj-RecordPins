@@ -17,7 +17,7 @@ import { loadChoices, resolveBinding } from "./MetadataResolver";
 
 /**
  * Members the platform offers at runtime but that are absent from the PCF reference.
- * Every use is feature detected and has a fallback. See docs/Architecture.md.
+ * Every use is feature detected and has a fallback. See the wiki page Architecture.
  */
 interface XrmLike {
     Utility?: {
