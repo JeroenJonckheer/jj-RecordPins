@@ -79,7 +79,7 @@ Images and pins belong to the record whose form holds the control. The solution 
 4. Select the subgrid, open **Components**, add **Record Pins** and choose it for Web, Phone and Tablet.
 5. Save & publish, and give your security roles rights on both tables.
 
-That is all: every property is optional. Colours, sizes, visible fields and what users may do can be set in the designer, see [Configuration](../../wiki/Configuration).
+That is all: every property is optional. Colours, sizes, visible fields and what users may do can be set in the designer, see [Configuration](docs/Configuration.md).
 
 ## Customization & commercial support
 
@@ -91,15 +91,15 @@ JJ Record Pins is free and open source (MIT) - use it, ship it, learn from it. ð
 
 ## Documentation
 
-Full docs live in the [**Wiki**](../../wiki):
+Full docs live in [**docs**](docs/README.md):
 
-- [Installation & Deployment](../../wiki/Installation-and-Deployment)
-- [Configuration](../../wiki/Configuration)
-- [Using Record Pins](../../wiki/Using-Record-Pins)
-- [Architecture](../../wiki/Architecture)
-- [Development & Testing](../../wiki/Development-and-Testing)
-- [Troubleshooting](../../wiki/Troubleshooting)
-- [Naming Convention](../../wiki/Naming-Convention)
+- [Installation & Deployment](docs/Installation-and-Deployment.md)
+- [Configuration](docs/Configuration.md)
+- [Using Record Pins](docs/Using-Record-Pins.md)
+- [Architecture](docs/Architecture.md)
+- [Development & Testing](docs/Development-and-Testing.md)
+- [Troubleshooting](docs/Troubleshooting.md)
+- [Naming Convention](docs/Naming-Convention.md)
 
 Changes per version are in the [changelog](CHANGELOG.md).
 
