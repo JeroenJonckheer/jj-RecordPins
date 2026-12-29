@@ -1,0 +1,26 @@
+node_modules/
+out/
+obj/
+bin/
+generated/
+*.log
+*.binlog
+.vs/
+*.user
+
+# Editor / tooling scratch
+.qodo/
+
+# Playwright runtime output (the produced media/ is committed, this is not)
+test-results/
+playwright-report/
+.playwright/
+demo-output/
+
+# esbuild output of the demo harness (source is committed, build is not)
+harness/demo.js
+harness/demo.css
+harness/*.map
+
+# Local renamed solution zips ready for upload to a GitHub release
+dist/

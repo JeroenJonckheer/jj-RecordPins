@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<forms xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <systemform>
+    <formid>{37db0266-addd-433d-821d-3195801cfed2}</formid>
+    <IntroducedVersion>0.1.0.0</IntroducedVersion>
+    <FormPresentation>1</FormPresentation>
+    <FormActivationState>1</FormActivationState>
+    <form>
+      <tabs>
+        <tab verticallayout="true" id="{f2164cab-5031-43da-899f-3d8fb4b77271}" IsUserDefined="1">
+          <labels>
+            <label description="General" languagecode="1033" />
+          </labels>
+          <columns>
+            <column width="100%">
+              <sections>
+                <section showlabel="false" showbar="false" IsUserDefined="0" id="{057d1106-6cd7-4fb5-97e2-51ef3862b1d8}">
+                  <labels>
+                    <label description="General" languagecode="1033" />
+                  </labels>
+                  <rows>
+                    <row>
+                      <cell id="{45c4eb75-c3af-426b-815d-11952fa5afb1}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_name" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="jj_name" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{442ae6a4-5537-454c-893d-bff5072d967e}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_priority" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="jj_priority" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{72d65652-020d-4953-af70-d9f82ea97521}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_responsible" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jj_responsible" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{36213075-41a9-4205-a4b0-fec0c159dab0}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_picture" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="jj_picture" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{6cf13634-36b0-42be-a5cd-d4b2c8733e70}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_note" classid="{E0DECE4B-6FC8-4a8f-A065-082708572369}" datafieldname="jj_note" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{e16e27d0-325c-413b-8117-d791f5ccde3b}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_status" classid="{3EF39988-22BB-4f0b-BBBE-64B5A3748AEE}" datafieldname="jj_status" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{2a785beb-cb6d-4b94-b45f-8c6010a5e00e}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_x" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="jj_x" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{5555ab1c-a331-46ce-9563-ab7795253125}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="jj_y" classid="{C3EFE0C3-0EC6-42be-8349-CBD9079DFD8E}" datafieldname="jj_y" />
+                      </cell>
+                    </row>
+                    <row>
+                      <cell id="{400afbe4-255b-49c1-9f99-2553d9ffd30a}">
+                        <labels>
+                          <label description="" languagecode="1033" />
+                        </labels>
+                        <control id="ownerid" classid="{270BD3DB-D9AF-4782-9025-509E298DEC0A}" datafieldname="ownerid" />
+                      </cell>
+                    </row>
+                  </rows>
+                </section>
+              </sections>
+            </column>
+          </columns>
+        </tab>
+      </tabs>
+    </form>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>1</CanBeDeleted>
+    <LocalizedNames>
+      <LocalizedName description="Information" languagecode="1033" />
+    </LocalizedNames>
+    <Descriptions>
+      <Description description="A form for this entity." languagecode="1033" />
+    </Descriptions>
+  </systemform>
+</forms>

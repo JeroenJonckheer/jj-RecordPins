@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{ebdb6e8e-ab06-4b4a-af4c-cafe68ef3230}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="jj_name" select="1" icon="1" preview="1">
+        <row name="result" id="jj_pinid">
+          <cell name="jj_name" width="300" />
+          <cell name="createdon" width="125" />
+          <cell name="jj_status" width="120" />
+          <cell name="jj_note" width="120" />
+          <cell name="jj_x" width="120" />
+          <cell name="jj_y" width="120" />
+          <cell name="jj_imageref" width="120" />
+          <cell name="jj_priority" width="120" />
+          <cell name="jj_responsible" width="120" />
+          <cell name="jj_picture" width="120" />
+          <cell name="modifiedon" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="jj_pin">
+          <attribute name="jj_pinid" />
+          <attribute name="jj_name" />
+          <attribute name="createdon" />
+          <order attribute="jj_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="jj_status" />
+          <attribute name="jj_note" />
+          <attribute name="jj_x" />
+          <attribute name="jj_y" />
+          <attribute name="jj_imageref" />
+          <attribute name="jj_priority" />
+          <attribute name="jj_responsible" />
+          <attribute name="jj_picture" />
+          <attribute name="modifiedon" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>0.1.0.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Pins" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

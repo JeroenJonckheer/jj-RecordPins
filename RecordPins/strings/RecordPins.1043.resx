@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="RecordPins_Name" xml:space="preserve"><value>Record Pins</value></data>
+  <data name="RecordPins_Desc" xml:space="preserve"><value>Zet records als speld op een afbeelding.</value></data>
+  <data name="Pins_Name" xml:space="preserve"><value>Spelden</value></data>
+  <data name="ImageColumn_Name" xml:space="preserve"><value>Afbeeldingskolom</value></data>
+  <data name="ImageColumn_Desc" xml:space="preserve"><value>Logische naam van de afbeeldingskolom op de hoofdtabel. Laat leeg als er maar één is.</value></data>
+  <data name="ParentLookup_Name" xml:space="preserve"><value>Opzoekkolom naar hoofdtabel</value></data>
+  <data name="ParentLookup_Desc" xml:space="preserve"><value>Logische naam van de opzoekkolom van speld naar hoofdtabel. Alleen nodig als er meer dan één is.</value></data>
+  <data name="AddPin" xml:space="preserve"><value>Speld toevoegen</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Annuleren</value></data>
+  <data name="ZoomIn" xml:space="preserve"><value>Inzoomen</value></data>
+  <data name="ZoomOut" xml:space="preserve"><value>Uitzoomen</value></data>
+  <data name="Fit" xml:space="preserve"><value>Passend maken</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Vernieuwen</value></data>
+  <data name="Loading" xml:space="preserve"><value>Afbeelding laden</value></data>
+  <data name="Viewport" xml:space="preserve"><value>Afbeelding met spelden</value></data>
+  <data name="Error_Generic" xml:space="preserve"><value>Er ging iets mis: {0}</value></data>
+  <data name="Error_NoParent" xml:space="preserve"><value>Sla het record eerst op. Spelden kun je alleen op een opgeslagen record zetten.</value></data>
+  <data name="Error_NoImage" xml:space="preserve"><value>Dit record heeft nog geen afbeelding. Upload er een en sla het record op.</value></data>
+  <data name="Error_Thumbnail" xml:space="preserve"><value>Alleen een miniatuur is beschikbaar. Zet 'Volledige afbeelding bewaren' aan bij de afbeeldingskolom en upload de afbeelding opnieuw.</value></data>
+  <data name="Error_Download" xml:space="preserve"><value>De afbeelding kon niet worden opgehaald: {0}</value></data>
+  <data name="Error_Decode" xml:space="preserve"><value>De browser kan deze afbeelding niet openen.</value></data>
+  <data name="Error_ParentLookup" xml:space="preserve"><value>De opzoekkolom van speld naar deze tabel is niet eenduidig. Vul bij 'Opzoekkolom naar hoofdtabel' een van deze in: {0}</value></data>
+  <data name="Error_ImageColumn" xml:space="preserve"><value>De afbeeldingskolom is niet eenduidig. Vul bij 'Afbeeldingskolom' een van deze in: {0}</value></data>
+  <data name="Error_Unplaced" xml:space="preserve"><value>{0} speld(en) hebben geen positie en worden niet getoond.</value></data>
+  <data name="Error_Incomplete" xml:space="preserve"><value>Niet alle spelden konden worden geladen.</value></data>
+  <data name="Warning_OtherImage" xml:space="preserve"><value>Sommige spelden (met !) zijn op een eerdere versie van deze afbeelding gezet. Verplaats ze om de plek te bevestigen.</value></data>
+  <data name="NewPin" xml:space="preserve"><value>Nieuwe speld</value></data>
+  <data name="Note" xml:space="preserve"><value>Notitie</value></data>
+  <data name="NotePlaceholder" xml:space="preserve"><value>Wat zie je hier?</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Save" xml:space="preserve"><value>Opslaan</value></data>
+  <data name="Close" xml:space="preserve"><value>Sluiten</value></data>
+  <data name="Delete" xml:space="preserve"><value>Verwijderen</value></data>
+  <data name="FullForm" xml:space="preserve"><value>Volledig formulier</value></data>
+  <data name="ConfirmDelete" xml:space="preserve"><value>Deze speld verwijderen?</value></data>
+  <data name="UnsavedChanges" xml:space="preserve"><value>Je hebt niet-opgeslagen wijzigingen.</value></data>
+  <data name="KeepEditing" xml:space="preserve"><value>Verder bewerken</value></data>
+  <data name="Discard" xml:space="preserve"><value>Niet bewaren</value></data>
+  <data name="EarlierImage" xml:space="preserve"><value>op een eerdere versie van deze afbeelding gezet</value></data>
+  <data name="Yes" xml:space="preserve"><value>Ja</value></data>
+  <data name="No" xml:space="preserve"><value>Nee</value></data>
+  <data name="Priority" xml:space="preserve"><value>Prioriteit</value></data>
+  <data name="Size_Small" xml:space="preserve"><value>Klein</value></data>
+  <data name="Size_Medium" xml:space="preserve"><value>Normaal</value></data>
+  <data name="Size_Large" xml:space="preserve"><value>Groot</value></data>
+  <data name="ColorBy_Name" xml:space="preserve"><value>Spelden kleuren op</value></data>
+  <data name="ColorBy_Desc" xml:space="preserve"><value>Welke keuze de kleur en letter van een speld en de legenda bepaalt.</value></data>
+  <data name="PinSize_Name" xml:space="preserve"><value>Grootte van spelden</value></data>
+  <data name="PinSize_Desc" xml:space="preserve"><value>Grootte van de spelden op de afbeelding.</value></data>
+  <data name="PinLabels_Name" xml:space="preserve"><value>Titels bij spelden tonen</value></data>
+  <data name="PinLabels_Desc" xml:space="preserve"><value>Toont de titel naast elke speld.</value></data>
+  <data name="ShowPriority_Name" xml:space="preserve"><value>Prioriteit tonen</value></data>
+  <data name="ShowPriority_Desc" xml:space="preserve"><value>Toont de prioriteit in het speldpaneel.</value></data>
+  <data name="ShowResponsible_Name" xml:space="preserve"><value>Verantwoordelijke tonen</value></data>
+  <data name="ShowResponsible_Desc" xml:space="preserve"><value>Toont de verantwoordelijke in het speldpaneel.</value></data>
+  <data name="ShowDates_Name" xml:space="preserve"><value>Datums tonen</value></data>
+  <data name="ShowDates_Desc" xml:space="preserve"><value>Toont wanneer een speld is gemaakt en voor het laatst is gewijzigd.</value></data>
+  <data name="ShowLegend_Name" xml:space="preserve"><value>Legenda tonen</value></data>
+  <data name="ShowLegend_Desc" xml:space="preserve"><value>Toont onder de afbeelding wat de kleuren betekenen.</value></data>
+  <data name="AllowImages_Name" xml:space="preserve"><value>Afbeeldingen toevoegen en verwijderen</value></data>
+  <data name="AllowImages_Desc" xml:space="preserve"><value>Alleen voor afbeeldingen in de tabel Pin image. Beveiligingsrollen blijven gelden.</value></data>
+  <data name="AllowCreate_Name" xml:space="preserve"><value>Spelden toevoegen</value></data>
+  <data name="AllowCreate_Desc" xml:space="preserve"><value>Beveiligingsrollen blijven gelden.</value></data>
+  <data name="AllowEdit_Name" xml:space="preserve"><value>Spelden bewerken</value></data>
+  <data name="AllowEdit_Desc" xml:space="preserve"><value>Beveiligingsrollen blijven gelden.</value></data>
+  <data name="AllowMove_Name" xml:space="preserve"><value>Spelden verplaatsen</value></data>
+  <data name="AllowMove_Desc" xml:space="preserve"><value>Beveiligingsrollen blijven gelden.</value></data>
+  <data name="AllowDelete_Name" xml:space="preserve"><value>Spelden verwijderen</value></data>
+  <data name="AllowDelete_Desc" xml:space="preserve"><value>Beveiligingsrollen blijven gelden.</value></data>
+  <data name="WheelZoom_Name" xml:space="preserve"><value>Zoomen met het muiswiel</value></data>
+  <data name="WheelZoom_Desc" xml:space="preserve"><value>Nee: het wiel scrolt het formulier, en Ctrl + wiel zoomt.</value></data>
+  <data name="Height_Name" xml:space="preserve"><value>Hoogte in pixels</value></data>
+  <data name="Height_Desc" xml:space="preserve"><value>Hoogte van het afbeeldingsvlak. Laat leeg om het venster te volgen.</value></data>
+  <data name="ShowDebug_Name" xml:space="preserve"><value>Debugschakelaar tonen</value></data>
+  <data name="ShowDebug_Desc" xml:space="preserve"><value>Technische details om te testen.</value></data>
+  <data name="Images" xml:space="preserve"><value>Afbeeldingen</value></data>
+  <data name="Image" xml:space="preserve"><value>Afbeelding</value></data>
+  <data name="PinCount" xml:space="preserve"><value>{0} speld(en)</value></data>
+  <data name="Legend" xml:space="preserve"><value>Legenda</value></data>
+  <data name="AddImage" xml:space="preserve"><value>Afbeelding toevoegen</value></data>
+  <data name="ImageDetails" xml:space="preserve"><value>Afbeeldingsgegevens</value></data>
+  <data name="DeleteImage" xml:space="preserve"><value>Afbeelding verwijderen</value></data>
+  <data name="ConfirmDeleteImage" xml:space="preserve"><value>Deze afbeelding en de {0} speld(en) erop verwijderen?</value></data>
+  <data name="Uploading" xml:space="preserve"><value>Uploaden</value></data>
+  <data name="Saving" xml:space="preserve"><value>Opslaan</value></data>
+  <data name="NoImageYet" xml:space="preserve"><value>Dit record heeft nog geen afbeeldingen. Voeg de eerste toe.</value></data>
+  <data name="Responsible" xml:space="preserve"><value>Verantwoordelijke</value></data>
+  <data name="Nobody" xml:space="preserve"><value>Niemand</value></data>
+  <data name="Choose" xml:space="preserve"><value>Kiezen</value></data>
+  <data name="Change" xml:space="preserve"><value>Wijzigen</value></data>
+  <data name="Clear" xml:space="preserve"><value>Leegmaken</value></data>
+  <data name="Created" xml:space="preserve"><value>Gemaakt op</value></data>
+  <data name="Modified" xml:space="preserve"><value>Laatst gewijzigd</value></data>
+  <data name="Move" xml:space="preserve"><value>Verplaatsen</value></data>
+  <data name="Moved" xml:space="preserve"><value>Verplaatst</value></data>
+  <data name="Undo" xml:space="preserve"><value>Ongedaan maken</value></data>
+  <data name="PlaceHere" xml:space="preserve"><value>Hier plaatsen</value></data>
+  <data name="HintClick" xml:space="preserve"><value>Klik op de plek voor de speld.</value></data>
+  <data name="HintMove" xml:space="preserve"><value>Klik op de nieuwe plek.</value></data>
+  <data name="HintCrosshair" xml:space="preserve"><value>Verschuif de afbeelding tot de plek onder het richtkruis ligt.</value></data>
+  <data name="Error_NoPicture" xml:space="preserve"><value>{0} speld(en) horen bij een afbeelding die hier niet beschikbaar is en worden niet getoond.</value></data>
+  <data name="Error_PictureLookup" xml:space="preserve"><value>De opzoekkolom van speldafbeelding naar deze tabel is niet eenduidig. Houd er één over van: {0}</value></data>
+  <data name="DoneStatus_Name" xml:space="preserve"><value>Afsluitende status</value></data>
+  <data name="DoneStatus_Desc" xml:space="preserve"><value>Nummer van de status die een speld afsluit en een eigen knop krijgt. Laat leeg voor de laatste status in de lijst.</value></data>
+  <data name="Me" xml:space="preserve"><value>Ik</value></data>
+  <data name="HintDrag" xml:space="preserve"><value>Sleep de speld op de afbeelding om hem te verplaatsen.</value></data>
+  <data name="Restored" xml:space="preserve"><value>Deze wijzigingen zijn nog niet opgeslagen. Sla ze op om ze te bewaren.</value></data>
+  <data name="Error_Offline" xml:space="preserve"><value>Geen verbinding. Wat je hebt getypt blijft staan; sla het op zodra je weer online bent.</value></data>
+  <data name="Error_PictureGone" xml:space="preserve"><value>De afbeelding van deze speld bestaat niet meer. Kopieer je tekst en zet de speld op een andere afbeelding.</value></data>
+</root>

@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="RecordPins_Name" xml:space="preserve"><value>Record Pins</value></data>
+  <data name="RecordPins_Desc" xml:space="preserve"><value>Pin records to any image.</value></data>
+  <data name="Pins_Name" xml:space="preserve"><value>Pins</value></data>
+  <data name="ImageColumn_Name" xml:space="preserve"><value>Image column</value></data>
+  <data name="ImageColumn_Desc" xml:space="preserve"><value>Logical name of the image column on the main table. Leave empty when there is only one.</value></data>
+  <data name="ParentLookup_Name" xml:space="preserve"><value>Parent lookup</value></data>
+  <data name="ParentLookup_Desc" xml:space="preserve"><value>Logical name of the lookup from pin to main table. Only needed when there is more than one.</value></data>
+  <data name="AddPin" xml:space="preserve"><value>Add pin</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="ZoomIn" xml:space="preserve"><value>Zoom in</value></data>
+  <data name="ZoomOut" xml:space="preserve"><value>Zoom out</value></data>
+  <data name="Fit" xml:space="preserve"><value>Fit</value></data>
+  <data name="Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Loading" xml:space="preserve"><value>Loading image</value></data>
+  <data name="Viewport" xml:space="preserve"><value>Image with pins</value></data>
+  <data name="Error_Generic" xml:space="preserve"><value>Something went wrong: {0}</value></data>
+  <data name="Error_NoParent" xml:space="preserve"><value>Save the record first. Pins can only be placed on a saved record.</value></data>
+  <data name="Error_NoImage" xml:space="preserve"><value>This record has no image yet. Upload one and save the record.</value></data>
+  <data name="Error_Thumbnail" xml:space="preserve"><value>Only a thumbnail is available. Turn on 'Can store full images' for the image column and upload the image again.</value></data>
+  <data name="Error_Download" xml:space="preserve"><value>The image could not be downloaded: {0}</value></data>
+  <data name="Error_Decode" xml:space="preserve"><value>This image could not be opened by the browser.</value></data>
+  <data name="Error_ParentLookup" xml:space="preserve"><value>The lookup from pin to this table is not clear. Set 'Parent lookup' to one of: {0}</value></data>
+  <data name="Error_ImageColumn" xml:space="preserve"><value>The image column is not clear. Set 'Image column' to one of: {0}</value></data>
+  <data name="Error_Unplaced" xml:space="preserve"><value>{0} pin(s) have no position and are not shown.</value></data>
+  <data name="Error_Incomplete" xml:space="preserve"><value>Not all pins could be loaded.</value></data>
+  <data name="Warning_OtherImage" xml:space="preserve"><value>Some pins (marked !) were placed on an earlier version of this image. Move them to confirm the spot.</value></data>
+  <data name="NewPin" xml:space="preserve"><value>New pin</value></data>
+  <data name="Note" xml:space="preserve"><value>Note</value></data>
+  <data name="NotePlaceholder" xml:space="preserve"><value>What do you see here?</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="FullForm" xml:space="preserve"><value>Full form</value></data>
+  <data name="ConfirmDelete" xml:space="preserve"><value>Delete this pin?</value></data>
+  <data name="UnsavedChanges" xml:space="preserve"><value>You have unsaved changes.</value></data>
+  <data name="KeepEditing" xml:space="preserve"><value>Keep editing</value></data>
+  <data name="Discard" xml:space="preserve"><value>Discard</value></data>
+  <data name="EarlierImage" xml:space="preserve"><value>placed on an earlier version of this image</value></data>
+  <data name="Yes" xml:space="preserve"><value>Yes</value></data>
+  <data name="No" xml:space="preserve"><value>No</value></data>
+  <data name="Priority" xml:space="preserve"><value>Priority</value></data>
+  <data name="Size_Small" xml:space="preserve"><value>Small</value></data>
+  <data name="Size_Medium" xml:space="preserve"><value>Medium</value></data>
+  <data name="Size_Large" xml:space="preserve"><value>Large</value></data>
+  <data name="ColorBy_Name" xml:space="preserve"><value>Colour pins by</value></data>
+  <data name="ColorBy_Desc" xml:space="preserve"><value>Which choice sets the colour and letter of a pin, and the legend.</value></data>
+  <data name="PinSize_Name" xml:space="preserve"><value>Pin size</value></data>
+  <data name="PinSize_Desc" xml:space="preserve"><value>Size of the pins on the image.</value></data>
+  <data name="PinLabels_Name" xml:space="preserve"><value>Show pin titles</value></data>
+  <data name="PinLabels_Desc" xml:space="preserve"><value>Shows the title next to each pin.</value></data>
+  <data name="ShowPriority_Name" xml:space="preserve"><value>Show priority</value></data>
+  <data name="ShowPriority_Desc" xml:space="preserve"><value>Shows the priority in the pin panel.</value></data>
+  <data name="ShowResponsible_Name" xml:space="preserve"><value>Show responsible</value></data>
+  <data name="ShowResponsible_Desc" xml:space="preserve"><value>Shows the responsible user in the pin panel.</value></data>
+  <data name="ShowDates_Name" xml:space="preserve"><value>Show dates</value></data>
+  <data name="ShowDates_Desc" xml:space="preserve"><value>Shows when a pin was created and last changed.</value></data>
+  <data name="ShowLegend_Name" xml:space="preserve"><value>Show legend</value></data>
+  <data name="ShowLegend_Desc" xml:space="preserve"><value>Shows the meaning of the colours below the image.</value></data>
+  <data name="AllowImages_Name" xml:space="preserve"><value>Allow adding and deleting images</value></data>
+  <data name="AllowImages_Desc" xml:space="preserve"><value>Only for images in the Pin image table. Security roles still apply.</value></data>
+  <data name="AllowCreate_Name" xml:space="preserve"><value>Allow adding pins</value></data>
+  <data name="AllowCreate_Desc" xml:space="preserve"><value>Security roles still apply.</value></data>
+  <data name="AllowEdit_Name" xml:space="preserve"><value>Allow editing pins</value></data>
+  <data name="AllowEdit_Desc" xml:space="preserve"><value>Security roles still apply.</value></data>
+  <data name="AllowMove_Name" xml:space="preserve"><value>Allow moving pins</value></data>
+  <data name="AllowMove_Desc" xml:space="preserve"><value>Security roles still apply.</value></data>
+  <data name="AllowDelete_Name" xml:space="preserve"><value>Allow deleting pins</value></data>
+  <data name="AllowDelete_Desc" xml:space="preserve"><value>Security roles still apply.</value></data>
+  <data name="WheelZoom_Name" xml:space="preserve"><value>Zoom with the mouse wheel</value></data>
+  <data name="WheelZoom_Desc" xml:space="preserve"><value>No: the wheel scrolls the form, and Ctrl + wheel zooms.</value></data>
+  <data name="Height_Name" xml:space="preserve"><value>Height in pixels</value></data>
+  <data name="Height_Desc" xml:space="preserve"><value>Height of the image area. Leave empty to follow the window.</value></data>
+  <data name="ShowDebug_Name" xml:space="preserve"><value>Show debug switch</value></data>
+  <data name="ShowDebug_Desc" xml:space="preserve"><value>Technical details for testing.</value></data>
+  <data name="Images" xml:space="preserve"><value>Images</value></data>
+  <data name="Image" xml:space="preserve"><value>Image</value></data>
+  <data name="PinCount" xml:space="preserve"><value>{0} pin(s)</value></data>
+  <data name="Legend" xml:space="preserve"><value>Legend</value></data>
+  <data name="AddImage" xml:space="preserve"><value>Add image</value></data>
+  <data name="ImageDetails" xml:space="preserve"><value>Image details</value></data>
+  <data name="DeleteImage" xml:space="preserve"><value>Delete image</value></data>
+  <data name="ConfirmDeleteImage" xml:space="preserve"><value>Delete this image and its {0} pin(s)?</value></data>
+  <data name="Uploading" xml:space="preserve"><value>Uploading</value></data>
+  <data name="Saving" xml:space="preserve"><value>Saving</value></data>
+  <data name="NoImageYet" xml:space="preserve"><value>This record has no images yet. Add the first one.</value></data>
+  <data name="Responsible" xml:space="preserve"><value>Responsible</value></data>
+  <data name="Nobody" xml:space="preserve"><value>Nobody</value></data>
+  <data name="Choose" xml:space="preserve"><value>Choose</value></data>
+  <data name="Change" xml:space="preserve"><value>Change</value></data>
+  <data name="Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Created" xml:space="preserve"><value>Created</value></data>
+  <data name="Modified" xml:space="preserve"><value>Last changed</value></data>
+  <data name="Move" xml:space="preserve"><value>Move</value></data>
+  <data name="Moved" xml:space="preserve"><value>Moved</value></data>
+  <data name="Undo" xml:space="preserve"><value>Undo</value></data>
+  <data name="PlaceHere" xml:space="preserve"><value>Place here</value></data>
+  <data name="HintClick" xml:space="preserve"><value>Click the spot for the pin.</value></data>
+  <data name="HintMove" xml:space="preserve"><value>Click the new spot.</value></data>
+  <data name="HintCrosshair" xml:space="preserve"><value>Move the image until the spot is under the crosshair.</value></data>
+  <data name="Error_NoPicture" xml:space="preserve"><value>{0} pin(s) belong to an image that is not available here and are not shown.</value></data>
+  <data name="Error_PictureLookup" xml:space="preserve"><value>The lookup from pin picture to this table is not clear. Keep only one of: {0}</value></data>
+  <data name="DoneStatus_Name" xml:space="preserve"><value>Closing status</value></data>
+  <data name="DoneStatus_Desc" xml:space="preserve"><value>Number of the status that closes a pin and gets its own button. Leave empty for the last status in the list.</value></data>
+  <data name="Me" xml:space="preserve"><value>Me</value></data>
+  <data name="HintDrag" xml:space="preserve"><value>Drag the pin on the image to move it.</value></data>
+  <data name="Restored" xml:space="preserve"><value>These changes were not saved yet. Save to keep them.</value></data>
+  <data name="Error_Offline" xml:space="preserve"><value>No connection. What you typed stays here; save it once you are back online.</value></data>
+  <data name="Error_PictureGone" xml:space="preserve"><value>The image of this pin no longer exists. Copy your text and place the pin on another image.</value></data>
+</root>

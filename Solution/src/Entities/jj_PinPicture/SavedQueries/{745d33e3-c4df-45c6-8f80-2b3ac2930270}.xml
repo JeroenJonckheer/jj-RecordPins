@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<savedqueries xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <savedquery>
+    <IsCustomizable>1</IsCustomizable>
+    <CanBeDeleted>0</CanBeDeleted>
+    <isquickfindquery>0</isquickfindquery>
+    <isprivate>0</isprivate>
+    <isdefault>1</isdefault>
+    <savedqueryid>{745d33e3-c4df-45c6-8f80-2b3ac2930270}</savedqueryid>
+    <layoutxml>
+      <grid name="resultset" jump="jj_name" select="1" icon="1" preview="1">
+        <row name="result" id="jj_pinpictureid">
+          <cell name="jj_name" width="300" />
+          <cell name="createdon" width="125" />
+          <cell name="jj_order" width="120" />
+          <cell name="modifiedon" width="120" />
+        </row>
+      </grid>
+    </layoutxml>
+    <querytype>0</querytype>
+    <fetchxml>
+      <fetch version="1.0" mapping="logical">
+        <entity name="jj_pinpicture">
+          <attribute name="jj_pinpictureid" />
+          <attribute name="jj_name" />
+          <attribute name="createdon" />
+          <order attribute="jj_name" descending="false" />
+          <filter type="and">
+            <condition attribute="statecode" operator="eq" value="0" />
+          </filter>
+          <attribute name="jj_order" />
+          <attribute name="modifiedon" />
+        </entity>
+      </fetch>
+    </fetchxml>
+    <IntroducedVersion>0.2.2.0</IntroducedVersion>
+    <LocalizedNames>
+      <LocalizedName description="Active Pin images" languagecode="1033" />
+    </LocalizedNames>
+  </savedquery>
+</savedqueries>

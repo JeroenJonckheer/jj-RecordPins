@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<EntityRelationships xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <EntityRelationship Name="business_unit_jj_pin" />
+  <EntityRelationship Name="business_unit_jj_pinpicture" />
+  <EntityRelationship Name="jj_pinpicture_jj_pin_picture" />
+  <EntityRelationship Name="jj_systemuser_jj_pin_responsible" />
+  <EntityRelationship Name="lk_jj_pin_createdby" />
+  <EntityRelationship Name="lk_jj_pin_modifiedby" />
+  <EntityRelationship Name="lk_jj_pinpicture_createdby" />
+  <EntityRelationship Name="lk_jj_pinpicture_modifiedby" />
+  <EntityRelationship Name="owner_jj_pin" />
+  <EntityRelationship Name="owner_jj_pinpicture" />
+  <EntityRelationship Name="team_jj_pin" />
+  <EntityRelationship Name="team_jj_pinpicture" />
+  <EntityRelationship Name="user_jj_pin" />
+  <EntityRelationship Name="user_jj_pinpicture" />
+</EntityRelationships>

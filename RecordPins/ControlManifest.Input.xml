@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<manifest>
+  <control namespace="Images" constructor="RecordPins" version="0.4.0" display-name-key="RecordPins_Name" description-key="RecordPins_Desc" control-type="virtual">
+    <external-service-usage enabled="false"></external-service-usage>
+    <data-set name="pins" display-name-key="Pins_Name"></data-set>
+    <property name="imageColumn" display-name-key="ImageColumn_Name" description-key="ImageColumn_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="parentLookup" display-name-key="ParentLookup_Name" description-key="ParentLookup_Desc" of-type="SingleLine.Text" usage="input" required="false" />
+    <property name="colorBy" display-name-key="ColorBy_Name" description-key="ColorBy_Desc" of-type="Enum" usage="input" required="false">
+      <value name="status" display-name-key="Status" default="true">status</value>
+      <value name="priority" display-name-key="Priority">priority</value>
+    </property>
+    <property name="pinSize" display-name-key="PinSize_Name" description-key="PinSize_Desc" of-type="Enum" usage="input" required="false">
+      <value name="small" display-name-key="Size_Small">small</value>
+      <value name="medium" display-name-key="Size_Medium" default="true">medium</value>
+      <value name="large" display-name-key="Size_Large">large</value>
+    </property>
+    <property name="pinLabels" display-name-key="PinLabels_Name" description-key="PinLabels_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes">yes</value>
+      <value name="no" display-name-key="No" default="true">no</value>
+    </property>
+    <property name="showPriority" display-name-key="ShowPriority_Name" description-key="ShowPriority_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="showResponsible" display-name-key="ShowResponsible_Name" description-key="ShowResponsible_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="showDates" display-name-key="ShowDates_Name" description-key="ShowDates_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="showLegend" display-name-key="ShowLegend_Name" description-key="ShowLegend_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="allowImages" display-name-key="AllowImages_Name" description-key="AllowImages_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="allowCreate" display-name-key="AllowCreate_Name" description-key="AllowCreate_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="allowEdit" display-name-key="AllowEdit_Name" description-key="AllowEdit_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="allowMove" display-name-key="AllowMove_Name" description-key="AllowMove_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="allowDelete" display-name-key="AllowDelete_Name" description-key="AllowDelete_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="wheelZoom" display-name-key="WheelZoom_Name" description-key="WheelZoom_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes" default="true">yes</value>
+      <value name="no" display-name-key="No">no</value>
+    </property>
+    <property name="height" display-name-key="Height_Name" description-key="Height_Desc" of-type="Whole.None" usage="input" required="false" />
+    <property name="doneStatus" display-name-key="DoneStatus_Name" description-key="DoneStatus_Desc" of-type="Whole.None" usage="input" required="false" />
+    <property name="showDebug" display-name-key="ShowDebug_Name" description-key="ShowDebug_Desc" of-type="Enum" usage="input" required="false">
+      <value name="yes" display-name-key="Yes">yes</value>
+      <value name="no" display-name-key="No" default="true">no</value>
+    </property>
+    <resources>
+      <code path="index.ts" order="1" />
+      <platform-library name="React" version="16.14.0" />
+      <platform-library name="Fluent" version="9.46.2" />
+      <css path="css/RecordPins.css" order="1" />
+      <resx path="strings/RecordPins.1033.resx" version="1.0.0" />
+      <resx path="strings/RecordPins.1043.resx" version="1.0.0" />
+    </resources>
+    <feature-usage>
+      <uses-feature name="Utility" required="true" />
+      <uses-feature name="WebAPI" required="true" />
+    </feature-usage>
+  </control>
+</manifest>
